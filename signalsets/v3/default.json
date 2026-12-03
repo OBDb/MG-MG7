@@ -28,110 +28,6 @@
   "signals": [
     {"id": "MG7_MISFIRES_C4", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfires, cylinder 4"}
   ]},
-{ "hdr": "7DF", "rax": "7EC", "cmd": {"22": "B001"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B001_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine module B001 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7EC", "cmd": {"22": "B003"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B003_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine module B003 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7EC", "cmd": {"22": "B00F"}, "freq": 4, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_EVCC_CHARGING", "path": "Battery.EVCC", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Charging"}
-  ]},
-{ "hdr": "7DF", "rax": "7EC", "cmd": {"22": "B010"}, "freq": 4, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B010_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine module B010 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"01": "0C"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"01": "0D"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "Current vehicle speed."}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"01": "46"}, "freq": 0.25,
-  "signals": [
-    {"id": "MG7_AAT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"01": "5B"}, "freq": 1,
-  "signals": [
-    {"id": "MG7_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "div": 2.55, "unit": "percent" }, "name": "State of charge", "suggestedMetric": "stateOfCharge"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B009"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B009_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine module B009 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B011"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B011_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine module B011 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B019"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B019_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine module B019 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B021"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_BMS_B021_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module read B021, raw"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B029"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B029_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine module B029 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B041"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_HVBAT_BUS_VOLTAGE", "path": "Battery.Internal", "fmt": { "len": 16, "max": 1023.75, "div": 4, "nullmax": 1023.5, "unit": "volts" }, "name": "HV battery bus voltage"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B042"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_HVBAT_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 4, "unit": "volts" }, "name": "HV battery voltage"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B043"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel tank level"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B045"}, "freq": 60, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B045_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine module B045 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B046"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_HVBAT_RAW_SOC", "path": "Battery.Internal", "fmt": { "len": 16, "max": 100, "div": 10, "unit": "percent" }, "name": "HV battery raw charge", "description": "HV battery raw charge"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B048"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_HVBAT_CHARGING", "path": "Battery", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "yesno" }, "name": "HV battery is charging?", "suggestedMetric": "isCharging"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B056"}, "freq": 60, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_HVBAT_TEMP", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "div": 2, "add": -40, "unit": "celsius" }, "name": "HV battery temperature"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B05C"}, "freq": 60, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_HVBAT_COOLANT_TEMP", "path": "Battery", "fmt": { "len": 8, "max": 87.5, "div": 2, "add": -40, "unit": "celsius" }, "name": "HV battery coolant temperature"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B061"}, "freq": 30, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B061_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine module B061 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B0B3"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_BMS_B0B3_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module read B0B3, raw"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B110"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B110_RAW", "path": "ECU", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Engine module B110 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B111"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_ECM_B111_RAW", "path": "ECU", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Engine module B111 raw value"}
-  ]},
-{ "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B115"}, "freq": 180, "dbgfilter": { "to": 2024, "from": 2026 },
-  "signals": [
-    {"id": "MG7_BMS_B115_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Battery module read B115, raw"}
-  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B001"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "MG7_ECM_B001_RAW_7E0_B001", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine module B001 raw value"}
@@ -155,6 +51,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B019"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "MG7_ECM_B019_RAW_7E0_B019", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine module B019 raw value"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "B021"}, "freq": 5,
+  "signals": [
+    {"id": "MG7_ECM_B021_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read B021, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B029"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -180,6 +80,10 @@
   "signals": [
     {"id": "MG7_ECM_B061_RAW_7E0_B061", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine module B061 raw value"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B0B3"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
+  "signals": [
+    {"id": "MG7_ECM_B0B3_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read B0B3, raw"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B110"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "MG7_ECM_B110_RAW_7E0_B110", "path": "ECU", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Engine module B110 raw value"}
@@ -187,6 +91,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B111"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "MG7_ECM_B111_RAW_7E0_B111", "path": "ECU", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Engine module B111 raw value"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "B115"}, "freq": 5,
+  "signals": [
+    {"id": "MG7_ECM_B115_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read B115, raw"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1940"}, "freq": 1,
   "signals": [
@@ -216,6 +124,10 @@
   "signals": [
     {"id": "MG7_TCM_B019_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission module B019 raw value"}
   ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "B021"}, "freq": 5,
+  "signals": [
+    {"id": "MG7_TCM_B021_RAW", "path": "Transmission", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Transmission read B021, raw"}
+  ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "B042"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "MG7_TCM_B042_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission module B042 raw value"}
@@ -231,6 +143,10 @@
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "B056"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "MG7_TCM_B056_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission module B056 raw value"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "B05C"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
+  "signals": [
+    {"id": "MG7_TCM_B05C_RAW", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission read B05C, raw"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "B423"}, "freq": 1,
   "signals": [
