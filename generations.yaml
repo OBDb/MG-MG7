@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/MG7"
+
+generations:
+  - name: "First Generation"
+    start_year: 2007
+    end_year: 2013
+    description: "Executive sedan derived from the Rover 75."
+  - name: "Second Generation"
+    start_year: 2023
+    end_year: null
+    description: "Liftback sedan with a 2.0 L turbocharged gasoline engine."
