@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22B05C
+test_cases:
+- expected_values:
+    MG7_TCM_B05C_RAW: 11
+  response: 7E90462B05C0B

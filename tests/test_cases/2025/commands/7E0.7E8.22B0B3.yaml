@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22B0B3
+test_cases:
+- expected_values:
+    MG7_ECM_B0B3_RAW: 0
+  response: 7E80562B0B30000

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22B110
+test_cases:
+- expected_values:
+    MG7_ECM_B110_RAW_7E0_B110: 13
+  response: 7E80562B110000D
+- expected_values:
+    MG7_ECM_B110_RAW_7E0_B110: -179
+  response: 7E80562B110FF4D
+- expected_values:
+    MG7_ECM_B110_RAW_7E0_B110: -9
+  response: 7E80562B110FFF7

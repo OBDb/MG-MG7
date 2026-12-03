@@ -1,0 +1,27 @@
+command_id: 7E1.7E9.22B003
+test_cases:
+- expected_values:
+    MG7_TCM_B003_RAW: 112
+  response: |-
+    7E80562B003021E
+    7E90462B00370
+- expected_values:
+    MG7_TCM_B003_RAW: 110
+  response: |-
+    7E80562B0030248
+    7E90462B0036E
+- expected_values:
+    MG7_TCM_B003_RAW: 114
+  response: |-
+    7E80562B003024A
+    7E90462B00372
+- expected_values:
+    MG7_TCM_B003_RAW: 77
+  response: |-
+    7E90462B0034D
+    7E80562B0030236
+- expected_values:
+    MG7_TCM_B003_RAW: 117
+  response: |-
+    7E90462B00375
+    7E80562B0030248
