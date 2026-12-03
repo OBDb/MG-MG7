@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22B048
+test_cases:
+- expected_values:
+    MG7_TCM_B048_RAW: 0
+  response: 7E90462B04800
+- expected_values:
+    MG7_TCM_B048_RAW: 126
+  response: 7E90462B0487E

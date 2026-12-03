@@ -1,0 +1,52 @@
+command_id: 7E0.7E8.22B045
+test_cases:
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 0
+  response: |-
+    7E80462B04500
+    7E90462B04500
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 5
+  response: |-
+    7E80462B04505
+    7E90462B04500
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 7
+  response: |-
+    7E80462B04507
+    7E90462B04500
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 8
+  response: |-
+    7E80462B04508
+    7E90462B04500
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 10
+  response: |-
+    7E80462B0450A
+    7E90462B04500
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 11
+  response: |-
+    7E80462B0450B
+    7E90462B04500
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 12
+  response: |-
+    7E80462B0450C
+    7E90462B04500
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 6
+  response: |-
+    7E90462B04500
+    7E80462B04506
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 7
+  response: |-
+    7E90462B04500
+    7E80462B04507
+- expected_values:
+    MG7_ECM_B045_RAW_7E0_B045: 8
+  response: |-
+    7E90462B04500
+    7E80462B04508

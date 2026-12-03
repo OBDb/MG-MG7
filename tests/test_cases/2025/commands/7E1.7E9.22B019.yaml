@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.22B019
+test_cases:
+- expected_values:
+    MG7_TCM_B019_RAW: 255
+  response: |-
+    7E80562B0190000
+    7E90462B019FF
+- expected_values:
+    MG7_TCM_B019_RAW: 255
+  response: |-
+    7E80562B0190ADE
+    7E90462B019FF
+- expected_values:
+    MG7_TCM_B019_RAW: 255
+  response: |-
+    7E90462B019FF
+    7E80562B0190000
