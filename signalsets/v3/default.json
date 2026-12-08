@@ -2,7 +2,7 @@
   "commands": [
 { "hdr": "7DF", "rax": "7E8", "dbg": true, "cmd": {"22": "B034"}, "freq": 1,
   "signals": [
-    {"id": "MG7_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "MG7_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7DF", "rax": "7E8", "dbg": true, "cmd": {"22": "B036"}, "freq": 1,
   "signals": [
